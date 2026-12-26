@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Input Data Kost — KOSANKU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 0.65rem 0.8rem;
+      border: 1px solid var(--border, #d8dee6);
+      border-radius: 10px;
+      font: inherit;
+      background: #fff;
+    }
+
+    .form-group textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .output-box {
+      margin-top: 1.5rem;
+      display: none;
+    }
+
+    .output-box pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 1rem;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html#daftar" class="brand" aria-label="Beranda Daftar Kost">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"></path>
+            <path d="M9.5 21v-6a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v6"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>KosanKu</strong>
+          <small>Input Data Kost</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="index.html#daftar" class="nav-link">Daftar Kost</a>
+        <a href="input.html" class="nav-link active">Input Kost</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section-card">
+      <h1>Form Input Data Kost</h1>
+      <p>Isi data di bawah ini untuk membuat objek data kost baru sesuai format <code>data.js</code>.</p>
+
+      <form id="kostInputForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nama">Nama Kost</label>
+            <input type="text" id="nama" required placeholder="Contoh: Kost Al-Falah Samata" />
+          </div>
+          <div class="form-group">
+            <label for="kategori">Kategori</label>
+            <select id="kategori" required>
+              <option value="Putra">Putra</option>
+              <option value="Putri">Putri</option>
+              <option value="Campur">Campur</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="hargaBulanan">Harga Bulanan (Rp)</label>
+            <input type="number" id="hargaBulanan" required min="0" step="50000" placeholder="650000" />
+          </div>
+          <div class="form-group">
+            <label for="jarakMeter">Jarak ke Kampus (meter)</label>
+            <input type="number" id="jarakMeter" required min="0" placeholder="350" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="lokasi">Lokasi / Alamat</label>
+          <input type="text" id="lokasi" required
+            placeholder="Jl. H.M. Yasin Limpo, Kel. Samata, Kec. Somba Opu, Gowa" />
+        </div>
+
+        <div class="form-group">
+          <label for="patokan">Patokan</label>
+          <input type="text" id="patokan" placeholder="Seberang Warung Coto Samata, 150 m dari Gerbang 2" />
+        </div>
+
+        <div class="form-group">
+          <label for="kondisiKos">Kondisi Kos</label>
+          <textarea id="kondisiKos" required
+            placeholder="Bangunan terawat, cat dinding bersih, lantai keramik utuh, dan atap bebas bocor."></textarea>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="gratisWifi">Gratis WiFi</label>
+            <select id="gratisWifi">
+              <option value="Ya (Gratis)">Ya (Gratis)</option>
+              <option value="Tidak / Terpisah">Tidak / Terpisah</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="kelistrikan">Kelistrikan (Bayar atau Tidak)</label>
+            <select id="kelistrikan">
+              <option value="Bayar Terpisah (Token/Meteran)">Bayar Terpisah (Token/Meteran)</option>
+              <option value="Termasuk (Gratis)">Termasuk (Gratis)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="keamanan">Keamanan</label>
+            <textarea id="keamanan"
+              placeholder="Pagar dikunci malam, CCTV di area parkir, dan lingkungan ramai mahasiswa."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="batasTamu">Batas Tamu</label>
+            <textarea id="batasTamu"
+              placeholder="Tamu lawan jenis hanya di teras depan hingga pukul 21.00 WITA."></textarea>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="kondisiAir">Kondisi Air</label>
+            <textarea id="kondisiAir" placeholder="Air sumur bor jernih, mengalir lancar 24 jam."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="sirkulasiUdara">Sirkulasi Udara</label>
+            <textarea id="sirkulasiUdara" placeholder="Baik — tersedia jendela dan ventilasi atas."></textarea>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fasilitasUtama">Fasilitas Utama (pisahkan dengan koma)</label>
+          <input type="text" id="fasilitasUtama" placeholder="WiFi, KM Dalam, Parkir Motor, Kipas Angin" />
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="namaPemilik">Nama Pemilik</label>
+            <input type="text" id="namaPemilik" placeholder="H. Syamsuddin" />
+          </div>
+          <div class="form-group">
+            <label for="whatsapp">Nomor WhatsApp (628...)</label>
+            <input type="text" id="whatsapp" placeholder="6281200000001" />
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Generate Data Kost</button>
+          <button type="button" id="copyBtn" class="btn">Salin Kode</button>
+          <button type="reset" class="btn">Reset Form</button>
+        </div>
+      </form>
+
+      <div class="output-box" id="outputBox">
+        <h3>Hasil Format <code>data.js</code></h3>
+        <pre id="outputCode"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById('kostInputForm');
+    const outputBox = document.getElementById('outputBox');
+    const outputCode = document.getElementById('outputCode');
+    const copyBtn = document.getElementById('copyBtn');
+
+    function slugify(text) {
+      return text
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9\s-]/g, '')
+        .replace(/\s+/g, '-');
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nama = document.getElementById('nama').value.trim();
+      const jarakMeter = Number(document.getElementById('jarakMeter').value) || 0;
+      const fasilitasUtama = document.getElementById('fasilitasUtama').value
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+      const dataObj = {
+        id: slugify(nama) || 'kost-baru',
+        nama,
+        kategori: document.getElementById('kategori').value,
+        terverifikasi: true,
+        lokasi: document.getElementById('lokasi').value.trim(),
+        patokan: document.getElementById('patokan').value.trim(),
+        jarakMeter,
+        jarakTeks: `${jarakMeter} m`,
+        hargaBulanan: Number(document.getElementById('hargaBulanan').value) || 0,
+        fasilitasUtama,
+        kondisiKos: document.getElementById('kondisiKos').value.trim(),
+        gratisWifi: document.getElementById('gratisWifi').value,
+        kelistrikan: document.getElementById('kelistrikan').value,
+        keamanan: document.getElementById('keamanan').value.trim(),
+        aturan: {
+          batasBertamu: document.getElementById('batasTamu').value.trim()
+        },
+        kondisiAir: document.getElementById('kondisiAir').value.trim(),
+        sirkulasiUdara: document.getElementById('sirkulasiUdara').value.trim(),
+        pemilik: {
+          nama: document.getElementById('namaPemilik').value.trim(),
+          whatsapp: document.getElementById('whatsapp').value.trim()
+        }
+      };
+
+      outputCode.textContent = JSON.stringify(dataObj, null, 2);
+      outputBox.style.display = 'block';
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      if (!outputCode.textContent) return;
+      try {
+        await navigator.clipboard.writeText(outputCode.textContent);
+        copyBtn.textContent = 'Tersalin!';
+        setTimeout(() => {
+          copyBtn.textContent = 'Salin Kode';
+        }, 1500);
+      } catch {
+        alert('Gagal menyalin otomatis. Silakan salin manual dari kotak hasil.');
+      }
+    });
+  </script>
+</body>
+
+</html>

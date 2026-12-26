@@ -43,6 +43,7 @@ const DATA_KOST_MENTAH = [
     ],
     kondisiAir: 'Air sumur bor jernih, mengalir lancar 24 jam menggunakan pompa otomatis dan 2 tandon atas.',
     sirkulasiUdara: 'Baik — tersedia jendela menghadap halaman samping dengan ventilasi atas (loster) sehingga udara tidak pengap.',
+    kondisiKos: 'Bangunan permanen 2 lantai dalam kondisi terawat, cat dinding bersih, lantai keramik utuh, dan atap bebas bocor.',
     aturan: {
       jamMalam: 'Pukul 22.30 WITA gerbang dikunci. Penghuni tetap diberi kunci pagar sendiri jika ada kegiatan kampus malam.',
       batasBertamu: 'Tamu lawan jenis hanya di ruang tamu teras depan hingga pukul 21.00 WITA. Teman sesama jenis boleh ke kamar sampai pukul 22.00 WITA.',
@@ -96,6 +97,7 @@ const DATA_KOST_MENTAH = [
     ],
     kondisiAir: 'Air PDAM bersih dan tidak berbau, didukung tandon cadangan 1.500 liter saat terjadi gangguan pipa.',
     sirkulasiUdara: 'Sangat baik — jendela kaca geser menghadap lorong terbuka yang mendapatkan cahaya pagi.',
+    kondisiKos: 'Bangunan relatif baru dan bersih, lorong rutin disapu tiap pagi, serta perabotan kamar dalam kondisi baik.',
     aturan: {
       jamMalam: 'Pukul 22.00 WITA pintu utama ditutup. Jika pulang terlambat karena praktikum/organisasi, wajib memberi kabar ke ibu kost.',
       batasBertamu: 'Tamu laki-laki (termasuk keluarga) hanya diterima di ruang tamu depan hingga pukul 20.00 WITA. Tidak diperkenankan menginap tanpa izin.',
@@ -148,6 +150,7 @@ const DATA_KOST_MENTAH = [
     ],
     kondisiAir: 'Air sumur bor cukup lancar. Saat musim kemarau panjang kadang sedikit keruh pada pagi hari, tetapi jernih kembali setelah disaring tandon.',
     sirkulasiUdara: 'Baik — jendela kayu model jalusi menghadap pepohonan rindang sehingga kamar tetap sejuk siang hari.',
+    kondisiKos: 'Bangunan 1 lantai sederhana namun terawat, halaman rapi, dan tidak ada rembesan air saat musim hujan.',
     aturan: {
       jamMalam: 'Tidak ada jam malam ketat, tetapi wajib menjaga ketenangan setelah pukul 22.30 WITA agar penghuni lain bisa istirahat.',
       batasBertamu: 'Tamu hanya sesama laki-laki di kamar. Tamu lawan jenis cukup di teras depan maksimal pukul 20.30 WITA.',
@@ -201,6 +204,7 @@ const DATA_KOST_MENTAH = [
     ],
     kondisiAir: 'Air PDAM dengan filter tambahan — sangat jernih, tidak berbau, dan tekanan air kuat di lantai 1 maupun 2.',
     sirkulasiUdara: 'Baik — memiliki jendela kaca lebar menghadap sisi timur serta exhaust fan di dalam kamar mandi.',
+    kondisiKos: 'Bangunan modern terawat sangat baik, cat dan plafon mulus, serta fasilitas bersama dibersihkan setiap minggu.',
     aturan: {
       jamMalam: 'Pintu gerbang dikunci pukul 22.30 WITA. Penghuni tetap memiliki akses kartu untuk masuk jika ada agenda kampus malam.',
       batasBertamu: 'Tamu laki-laki hanya di lobi lantai 1 hingga pukul 20.30 WITA. Tamu perempuan boleh ke kamar maksimal pukul 21.30 WITA.',
@@ -254,6 +258,7 @@ const DATA_KOST_MENTAH = [
     ],
     kondisiAir: 'Air PDAM bersih dan jernih. Sesekali aliran mengecil pada jam 17.00–19.00, namun langsung teratasi oleh tandon penampung.',
     sirkulasiUdara: 'Baik — dilengkapi jendela berteralis dan lubang angin atas sehingga cahaya matahari masuk merata.',
+    kondisiKos: 'Bangunan cukup terawat, dinding kamar baru dicat ulang, dan area parkir beratap kanopi sehingga motor terlindung.',
     aturan: {
       jamMalam: 'Pukul 22.00 WITA pagar dikunci. Penghuni harap melapor ke pengelola jika akan pulang di atas pukul 22.00 WITA.',
       batasBertamu: 'Tamu pria hanya sampai ruang tamu/teras depan hingga pukul 20.00 WITA. Teman wanita boleh menginap maksimal 1 malam dengan izin pemilik.',
@@ -307,6 +312,7 @@ const DATA_KOST_MENTAH = [
     ],
     kondisiAir: 'Air sumur bor jernih, tidak berbau besi, dan mengalir deras sepanjang hari.',
     sirkulasiUdara: 'Baik — jendela kaca geser lebar memberi pencahayaan alami dan pertukaran udara yang nyaman.',
+    kondisiKos: 'Bangunan bersih dan terawat, kamar mandi tidak licin, serta saluran pembuangan air lancar.',
     aturan: {
       jamMalam: 'Pukul 23.00 WITA pagar ditutup dan digembok; setiap penghuni memegang kunci duplikat pagar.',
       batasBertamu: 'Tamu wanita hanya diperkenankan di ruang tamu luar maksimal pukul 20.30 WITA. Teman kuliah sesama jenis bebas berkunjung hingga pukul 22.00 WITA.',
@@ -343,6 +349,7 @@ const DATA_KOST_MENTAH = [
     fasilitasKamarMandi: [],
     kondisiAir: '-',
     sirkulasiUdara: '-',
+    kondisiKos: '-',
     aturan: { jamMalam: '-', batasBertamu: '-', kunjunganPemilik: '-' },
     keamanan: '-',
     riwayatBanjir: '-',

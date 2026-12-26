@@ -1,29 +1,34 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kost sekitar UIN Alauddin Makassar — Prototipe</title>
-  <meta name="description" content="Prototipe website sederhana untuk mencari kost terverifikasi di sekitar kampus UIN Alauddin Makassar (Kampus II Samata)." />
+  <title>KOSANKU</title>
+  <meta name="description"
+    content="Prototipe website sederhana untuk mencari kost terverifikasi di sekitar kampus UIN Alauddin Makassar (Kampus II Samata)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <!-- Header Atas -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#daftar" class="brand" aria-label="Beranda Daftar Kost">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 10.5L12 3l9 7.5"></path>
             <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"></path>
             <path d="M9.5 21v-6a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v6"></path>
           </svg>
         </span>
         <span class="brand-text">
-          <strong>Kost Samata</strong>
+          <strong>KosanKu</strong>
           <small>Sekitar UIN Alauddin Makassar</small>
         </span>
       </a>
@@ -35,6 +40,7 @@
           Checklist Survei
           <span class="nav-badge" id="desktopChecklistBadge">0/17</span>
         </a>
+        <a href="input.html" class="nav-link">Buatkan Kost</a>
       </nav>
     </div>
   </header>
@@ -50,7 +56,8 @@
         <strong>data contoh</strong> untuk keperluan simulasi.
       </p>
       <p class="footer-sub">
-        Hanya menampilkan kost dengan pemilik terverifikasi (disimulasikan). Tidak ada login, pembayaran online, rating, atau chat internal.
+        Hanya menampilkan kost dengan pemilik terverifikasi (disimulasikan). Tidak ada login, pembayaran online, rating,
+        atau chat internal.
       </p>
     </div>
   </footer>
@@ -58,22 +65,33 @@
   <!-- Navigasi Bawah Khusus Ponsel -->
   <nav class="bottom-nav" aria-label="Navigasi bawah ponsel">
     <a href="#daftar" data-nav="daftar" class="bottom-nav-item active">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="11" cy="11" r="7"></circle>
         <path d="m20 20-3.5-3.5"></path>
       </svg>
       <span>Daftar Kost</span>
     </a>
     <a href="#checklist" data-nav="checklist" class="bottom-nav-item">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <rect x="4" y="4" width="16" height="16" rx="3"></rect>
         <path d="m8.5 12 2.5 2.5 4.5-5"></path>
       </svg>
       <span>Checklist <small id="mobileChecklistBadge">(0/17)</small></span>
+    </a>
+    <a href="input.html" class="bottom-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 5v14"></path>
+        <path d="M5 12h14"></path>
+      </svg>
+      <span>Input Kost</span>
     </a>
   </nav>
 
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
+
 </html>

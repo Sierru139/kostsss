@@ -380,6 +380,10 @@
               </div>
             </div>
             <div class="info-blocks">
+              <div class="info-box" style="grid-column: 1 / -1;">
+                <strong>Kondisi Kos</strong>
+                <p>${esc(kost.kondisiKos)}</p>
+              </div>
               <div class="info-box">
                 <strong>Kondisi Air</strong>
                 <p>${esc(kost.kondisiAir)}</p>
